@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: skyblue;
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    header{
+        background-color: blue;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+    nav{
+        background-color: black;
+        text-align: center;
+        padding: 10px;
+    }
+    nav a{
+        color: white;
+        text-decoration: none;
+        margin: 10px;
+    }
+    .container{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin: 10px;
+    }
+    .card{
+        background-color: white;
+        padding: 20px;
+        border-radius: 40px;
+        text-align: center;
+    }
+    img{
+        max-width: 100%;
+        height: auto;
+        border-radius: 30px;
+    }
+     @media (min-width:600px) {
+        .container{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+     }
+       @media (min-width:900px) {
+        .container{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+         header{
+        background-color: red;
+     }
+     }
+
+</style>
+<body>
+    <header>
+          <h1> Welcome to CSS class</h1>
+    <p>We have completed responsive desigen using for mobile,tablet and desktop</p>
+    </header>
+    <nav>
+        <a href="">Home</a>
+         <a href="">About</a>
+          <a href="">Services</a>
+           <a href="">Contact</a>
+    </nav>
+    <main>
+        <div class="container">
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHUaj596TqAU6mgSBaYmmhSlcR8qUqk-oXc3_8e1jioaa1KBoBxqG-PpID&s=10" height="300px" width="200px" >
+                <h3>Mountain</h3>
+                <p>mountain is very beautiful</p>
+            </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvRJLXY7EIuWOz3kRoohIND3zRY3jk0XKIhmcMi0Jufw&s=10" height="300px" width="200px">
+            <h3>Blur</h3>
+            <p>Get a blured image by appending blur</p>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt-Lf3DuulnI0FZ0Bw4G6hYf_y_JTBXMq-q1js_2PljynJESl3-68RL29c&s=10" height="300px" width="200px" alt="">
+            <h3>flower</h3>
+            <p>it is beautiful flower</p>
+        </div>
+         </div>
+    </main>
+    <footer>
+        <p>BCA 1 year 2nd semester students @copy right . Adress KLE campus mudhol road mahalingapur</p>
+    </footer>
+
+</body>
+</html>
