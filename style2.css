@@ -1,0 +1,28 @@
+ div{
+     background-color: brown;
+     width: 300px;
+     height: 400px;
+     text-align: center;
+     margin: 30px;
+     font-family: Arial, Helvetica, sans-serif;
+     border-radius: 30px;
+} 
+child{
+    background-color: white;
+    width: 250px;
+    height: 350px;
+    text-align: center;
+    margin: 30px;
+    font-family: arial;
+    border-top: 80px white;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px;
+}
+img{
+    border-radius: 50%;
+    border: 5px solid black;
+    margin: 30px auto auto;
+    width: 100px;
+    height: 100px;
+
+}
